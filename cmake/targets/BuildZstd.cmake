@@ -4,7 +4,7 @@ register_repository(
   REPOSITORY
     facebook/zstd
   COMMIT
-    f8745da6ff1ad1e7bab384bd1f9d742439278e99
+    916e8e70b33317d469a41ee837e47317807815c8
 )
 
 register_cmake_command(
