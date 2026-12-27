@@ -4,7 +4,7 @@ register_repository(
   REPOSITORY
     libarchive/libarchive
   COMMIT
-    898dc8319355b7e985f68a9819f182aaed61b53a
+    68acf70c1fb6e490e45bbd0c29590945c29a069d
 )
 
 register_cmake_command(
